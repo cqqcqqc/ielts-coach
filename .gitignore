@@ -1,0 +1,14 @@
+.DS_Store
+*.app/
+*.icns
+build/
+.screenshots/
+.trae-html-share-packages/
+.env
+.env.*
+*.db
+*.db-*
+*.sqlite*
+config.json
+__pycache__/
+.venv/
