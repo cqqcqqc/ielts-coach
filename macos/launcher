@@ -1,0 +1,9 @@
+#!/bin/bash
+# 雅思冲刺营 启动器：双击 .app 后，用系统默认浏览器打开内置的 index.html
+DIR="$(cd "$(dirname "$0")" && pwd)"
+HTML="$DIR/../Resources/index.html"
+if [ ! -f "$HTML" ]; then
+  osascript -e 'display alert "雅思冲刺营" message "未找到内置页面 index.html，请重新安装应用。"'
+  exit 1
+fi
+open "$HTML"
